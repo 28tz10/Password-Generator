@@ -1,0 +1,6 @@
+hashcracker\CircularBuffer.class
+hashcracker\PasswordRanker.class
+hashcracker\WebScraper.class
+hashcracker\CircularBufferADT.class
+hashcracker\PasswordBuilder.class
+hashcracker\CrackingAttempt.class
